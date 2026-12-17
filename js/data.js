@@ -141,7 +141,46 @@ window.REPORT = {
     { n: 6,  label: "3D concept models", src: "From Idea to Connection · GEW 2026" }
   ],
 
-  /* One compact acknowledgment section. logo: file in /logos, or "" to show the name as text.
+  /* Guests and trainers hosted in 2026 (Chapter 12 portrait gallery).
+     photo: file in /img/people. size: "xl" (largest), "l2" (large on every screen) or "l" (large on wide screens). */
+  people: [
+    { name: "Mustafa Jabbar Sanad", title: "Minister of Communications", photo: "mustafa-jabbar-sanad.webp", size: "xl" },
+    { name: "Ahmed Ali Al-Moosawi", title: "Co-Founder & CEO at Tafa3ul Group", photo: "ahmed-ali-al-moosawi.webp" },
+    { name: "Ali Murtadha", title: "Co-Founder & PR Director at Tafa3ul Group", photo: "ali-murtadha.webp" },
+    { name: "Ahmed Oudah", title: "Growth Marketing Manager at 1001", photo: "ahmed-oudah.webp" },
+    { name: "Taha Ahmed", title: "Founder & Creative Director at Kashida Studio", photo: "taha-ahmed.webp" },
+    { name: "Bahaa Al-Din Salem", title: "Chairman of Nas Iraq Holding Group", photo: "bahaa-al-din-salem.webp", size: "l2" },
+    { name: "Hassan Ali", title: "Team Leader at Tafa3ul Media & Senior Graphic Designer", photo: "hassan-ali.webp" },
+    { name: "Dr. Ali Samir", title: "Director of Al-Thaqalain Hospital, Basra", photo: "ali-samir.webp" },
+    { name: "Abubakr Osamah", title: "Operations Manager at Sindibad", photo: "abubakr-osamah.webp" },
+    { name: "Ammar Al-Khatib", title: "Executive Director, MCT; Founder at Uplevel", photo: "ammar-al-khatib.webp" },
+    { name: "Manar Al-Obaidi", title: "Member of the Board of Directors of the International Development Bank; CEO of Al-Oula Financial Solutions", photo: "manar-al-obaidi.webp", size: "l" },
+    { name: "Jad El Jamous", title: "Head of Growth & Analytics at 1001.TV", photo: "jad-el-jamous.webp" },
+    { name: "Hussein Abbas", title: "Co-Founder & Operations Manager at Fedshi", photo: "hussein-abbas.webp" },
+    { name: "Khalid Najm Alsaady", title: "Founder & CEO, Jaamila.com", photo: "khalid-najm-alsaady.webp" },
+    { name: "Muslim Aqeel", title: "Product Development and Operations Lead", photo: "muslim-aqeel.webp" },
+    { name: "Dr. Ali Jalil", title: "Dentist, entrepreneur and founder of Project U", photo: "ali-jalil.webp" },
+    { name: "Hussain Haider", title: "Recruitment and HR Specialist at an oil and gas company, with 15 years in the sector", photo: "hussain-haider.webp" },
+    { name: "Ahmed Jasim", title: "Director of Cybersecurity at the Ministry of Communications", photo: "ahmed-jasim.webp", size: "l" },
+    { name: "Ahmed Fahad Al-Shagra", title: "Co-Founder and CPO of 1001", photo: "ahmed-fahad-al-shagra.webp" },
+    { name: "Anas Al-Murshid", title: "Business Development & Public Relations Consultant", photo: "anas-al-murshid.webp" },
+    { name: "Mohammed Al-Hilo", title: "CEO of Fasila Agency", photo: "mohammed-al-hilo.webp" },
+    { name: "Azhar Majed Al-Ghalom", title: "HR Specialist at International Links", photo: "azhar-majed-al-ghalom.webp" },
+    { name: "Michael Lilier", title: "Head of the Promoting Employment in Iraq's Digital and Green Economy (ProDIGI) Project, GIZ Iraq", photo: "michael-lilier.webp", size: "l" },
+    { name: "Mohammed Hilfi", title: "Business Development Manager at Noon Academy", photo: "mohammed-hilfi.webp" },
+    { name: "Eman Aqeel", title: "Team Leader & Senior Digital Media Buyer at Tafa3ul Group", photo: "eman-aqeel.webp" },
+    { name: "Eman Kareem", title: "Product Developer at DUDES Studio", photo: "eman-kareem.webp" },
+    { name: "Ali Al-Hilli", title: "Chief Commercial & Strategy Officer at FiberX", photo: "ali-al-hilli.webp" },
+    { name: "Jaafar Sadiq", title: "Co-Founder & CEO of Bcorp", photo: "jaafar-sadiq.webp" },
+    { name: "Ahmed Sadiq", title: "Director of Abwab Iraq", photo: "ahmed-sadiq.webp" },
+    { name: "Dr. Hassan Al-Shammaa", title: "Psychologist; Founder & Director of Insight Mental Health Clinic", photo: "hassan-al-shammaa.webp" },
+    { name: "Taha Iyad Jabbar", title: "Orthopedic Resident Surgeon; CEO and Co-Founder of Saleem App", photo: "taha-iyad-jabbar.webp" },
+    { name: "Sinan Safaa", title: "Chief Technical Officer at Masarat Company, Iraqi Engineers Union", photo: "sinan-safaa.webp" },
+    { name: "Dr. Azad Hassan", title: "Entrepreneur and digital economy advocate", photo: "azad-hassan.webp" },
+    { name: "Mohammed Jamal", title: "CEO of Kapita Research", photo: "mohammed-jamal.webp" }
+  ],
+
+  /* One compact acknowledgment section. logo: file in /logos, or "" to show the name as text. Only logos are shown; roles are kept for reference.
      dark: true for logos supplied in white only. */
   partners: [
     { name: "Tafa3ul Group", logo: "group.png", role: "Design partner, Simulation Game" },
@@ -158,13 +197,12 @@ window.REPORT = {
     { name: "Durrat Al-Khaleej", logo: "durrat.png", dark: true, role: "Sponsor, Summer Hub" },
     { name: "Baghdad Game Lab", logo: "bgl.png", role: "National organizer, Iraq Game Jam" },
     { name: "Aymen Library", logo: "aymen.png", role: "Organizational training client · Basra site sponsor, Iraq Game Jam" },
-    { name: "FiberX", logo: "fiberx.png", dark: true, role: "Sponsor, Fasil Ramadani and the Iraq Game Jam Basra site" },
+    { name: "FiberX", logo: "fiberx.png", role: "Sponsor, Fasil Ramadani and the Iraq Game Jam Basra site" },
     { name: "Cafe 1971", logo: "1971.png", dark: true, role: "Basra site sponsor, Iraq Game Jam" },
     { name: "Le Moulin D'or", logo: "moulin.png", role: "Sponsor, Fasil Ramadani" },
     { name: "Mas for Event", logo: "mas.png", dark: true, role: "Sponsor, Fasil Ramadani" },
     { name: "Tech4Peace", logo: "t4p.png", role: "Organizer of IGF Iraq 2026, host forum of HubCast Live" },
     { name: "Foundation Hub", logo: "foundation.png", role: "Organizer, SmartSuite AI Challenge (Tafa3ul Hub as media partner)" },
     { name: "Baghdad Design Week", logo: "bdw.png", role: "Host of the December sessions" }
-  ],
-  partnersAlso: "With thanks also to the Goethe-Institut, the Institut français and the French Embassy, national sponsors of Iraq Game Jam; to IGF Iraq 2026; and to 1001, where full HubCast episodes are published."
+  ]
 };

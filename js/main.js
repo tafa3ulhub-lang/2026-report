@@ -171,9 +171,30 @@
   });
   $("#exDx").addEventListener("click", () => dlg.close());
 
-  /* Partners: one compact section */
-  $("#plist").innerHTML = R.partners.map(p => `<li><span class="lg">${p.logo ? `<img src="logos/${esc(p.logo)}" alt="" loading="lazy"${p.dark ? ' class="dk"' : ""}>` : `<span aria-hidden="true">${esc(p.name)}</span>`}</span><span><b>${esc(p.name)}</b><small>${esc(p.role)}</small></span></li>`).join("");
-  $("#pAlso").textContent = R.partnersAlso;
+  /* Partners: logos only, sized by area so wide and square marks read at a similar weight */
+  $("#plist").innerHTML = R.partners.map(p => p.logo
+    ? `<li><img src="logos/${esc(p.logo)}" alt="${esc(p.name)}" loading="lazy"${p.dark ? ' class="dk"' : ""}></li>`
+    : `<li><span class="wm">${esc(p.name)}</span></li>`).join("");
+  const sizeLogo = img => {
+    const r = img.naturalWidth / img.naturalHeight || 1;
+    const h = Math.max(24, Math.min(48, 48 / Math.pow(r, 0.4)));
+    img.style.height = h.toFixed(1) + "px";
+    img.style.width = "auto";
+  };
+  $$("#plist img").forEach(img => img.complete && img.naturalWidth ? sizeLogo(img) : img.addEventListener("load", () => sizeLogo(img), { once: true }));
+
+  /* People gallery: name always visible, title on hover, focus or tap */
+  const pg = $("#pgal");
+  if (pg && R.people) {
+    pg.innerHTML = R.people.map((p, i) => `<li class="pp${p.size ? " " + p.size : ""}"><button type="button" class="pb" aria-expanded="false" aria-describedby="pt${i}"><span class="ph"><img src="img/people/${esc(p.photo)}" alt="Portrait of ${esc(p.name)}" loading="lazy" width="600" height="750"><span class="pt" id="pt${i}">${esc(p.title)}</span></span><span class="pn">${esc(p.name)}</span></button></li>`).join("");
+    pg.addEventListener("click", e => {
+      const b = e.target.closest(".pb"); if (!b) return;
+      const was = b.getAttribute("aria-expanded") === "true";
+      $$(".pb[aria-expanded=true]", pg).forEach(x => x.setAttribute("aria-expanded", "false"));
+      b.setAttribute("aria-expanded", was ? "false" : "true");
+    });
+    document.addEventListener("keydown", e => { if (e.key === "Escape") $$(".pb[aria-expanded=true]", pg).forEach(x => x.setAttribute("aria-expanded", "false")); });
+  }
 
   onScroll();
 }
